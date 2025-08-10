@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aurora Party Festas</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fff8f0;
+        color: #333;
+      }
+      header {
+        background-image: linear-gradient(to right, #FCF4C9, #FEE3E2, #FBCDF2, #E8BEFA, #ABBFFF, #BBF3C0);
+        color: #333;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+      nav {
+        background-color: #ffe5b4;
+        padding: 10px;
+        text-align: center;
+      }
+      nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #444;
+        font-weight: bold;
+      }
+      section {
+        padding: 2rem;
+      }
+      .produtos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: center;
+      }
+      .item {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 16px;
+        padding: 1rem;
+        width: 250px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .item:hover {
+        transform: scale(1.03);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      }
+      .texto {
+        max-width: 800px;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        font-family: 'Georgia', serif;
+        line-height: 1.6;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        text-align: left;
+      }
+      h2 {
+        font-size: 2em;
+        margin-bottom: 10px;
+        text-align: center;
+      }
+      img {
+        max-width: 250px;
+        margin: 10px;
+        border-radius: 10px;
+        box-shadow: 0 0 8px rgba(0,0,0,0.15);
+      }
+      .voltar {
+        display: inline-block;
+        margin-top: 2rem;
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: #ff6f00;
+        font-weight: bold;
+        border: 2px solid #ff6f00;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        transition: background-color 0.3s, color 0.3s;
+      }
+      .voltar:hover {
+        background-color: #ff6f00;
+        color: white;
+      }
+      footer {
+        text-align: center;
+        padding: 1rem;
+        background: #f0f0f0;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Cabeçalho e menu -->
+    <header>
+      <h1>Aurora Party Festas</h1>
+      <p>Aluguel de decoração de festas</p>
+    </header>
+    <nav>
+      <a href="#home">Início</a>
+      <a href="#pp">Festa PP</a>
+      <a href="#p">Festa P</a>
+      <a href="#m">Festa M</a>
+      <a href="#g">Festa G</a>
+    </nav>
+
+    <!-- Página inicial -->
+    <section id="home">
+      <h2>Nossos Diferenciais</h2>
+      <div class="produtos">
+        <a href="#g" class="item">
+          <h3>Festa Tamanho G</h3>
+          <p>Pacote completo para grandes eventos. Ideal para 80+ convidados.</p>
+        </a>
+        <a href="#m" class="item">
+          <h3>Festa Tamanho M</h3>
+          <p>Perfeito para festas médias. Atende até 50.</p>
+        </a>
+        <a href="#p" class="item">
+          <h3>Festa Tamanho P</h3>
+          <p>Pacote prático para celebrações pequenas.</p>
+        </a>
+        <a href="#pp" class="item">
+          <h3>Festa Tamanho PP</h3>
+          <p>Compacto, ideal para mini festas.</p>
+        </a>
+      </div>
+      <h2>Entre em Contato</h2>
+      <p style="text-align:center;">
+        WhatsApp: (19) 98175-8244 |
+        Instagram:
+        <a href="https://instagram.com/aurorapartyfestas" target="_blank" style="color:#ff6f00; font-weight:bold; text-decoration:none;">
+          @aurorapartyfestas
+        </a>
+      </p>
+    </section>
+
+    <!-- Festa PP -->
+    <section id="pp">
+      <h2>🎀 Festa Tamanho PP</h2>
+      <div class="texto">
+        Encanto na medida certa!  
+        Ideal para até 15 pessoas, perfeita para mini-festas e celebrações rápidas.  
+        ✨ Menos é mais — e cada detalhe importa.
+      </div>
+      <img src="pp1.png">
+      <img src="pp2.png">
+      <img src="pp3.png">
+      <br>
+      <a href="#home" class="voltar">⬅ Voltar</a>
+    </section>
+
+    <!-- Festa P -->
+    <section id="p">
+      <h2>🎈 Festa Tamanho P</h2>
+      <div class="texto">
+        O charme das pequenas comemorações!  
+        Pensada para até 30 pessoas, com clima caloroso e decoração linda.  
+        ✨ Pequena no tamanho, gigante no significado.
+      </div>
+      <img src="p1.png">
+      <img src="p2.png">
+      <img src="p3.png">
+      <img src="p4.png">
+      <img src="p5.png">
+      <br>
+      <a href="#home" class="voltar">⬅ Voltar</a>
+    </section>
+
+    <!-- Festa M -->
+    <section id="m">
+      <h2>🎊 Festa Tamanho M</h2>
+      <div class="texto">
+        Celebre com charme e praticidade!  
+        Ideal para até 50 pessoas, oferecendo estilo e conforto.  
+        ✨ Mais estilo, menos preocupações.
+      </div>
+      <img src="m1.png">
+      <img src="m2.png">
+      <img src="m3.png">
+      <br>
+      <a href="#home" class="voltar">⬅ Voltar</a>
+    </section>
+
+    <!-- Festa G -->
+    <section id="g">
+      <h2>🌟 Festa Tamanho G</h2>
+      <div class="texto">
+        Transforme sua celebração em um evento inesquecível!  
+        Perfeita para 80+ convidados, com decoração impecável e ambiente acolhedor.  
+        ✨ Mais beleza. Mais memórias.
+      </div>
+      <img src="g1.png">
+      <img src="g2.png">
+      <img src="g3.png">
+      <br>
+      <a href="#home" class="voltar">⬅ Voltar</a>
+    </section>
+
+    <footer>
+      &copy; 2025 Aurora Party Festas. Todos os direitos reservados.
+    </footer>
+
+  </body>
+</html>
+
